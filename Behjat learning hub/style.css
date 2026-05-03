@@ -1,0 +1,219 @@
+/* style.css - External Stylesheet for Learn with Behjat */
+/* =======================================================
+   EASY BACKGROUND IMAGE MANUAL LINK:
+   Replace the background-image URL below with any image you like.
+   Just change the url('YOUR-IMAGE.jpg') to your desired background.
+   ======================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Poppins', system-ui, -apple-system, 'Roboto', sans-serif;
+  /* --------------------------------------------
+     MANUALLY LINK BACKGROUND IMAGE HERE:
+     Uncomment and replace the placeholder with your own image URL.
+     Example: url('https://example.com/islamic-bg.jpg')
+     -------------------------------------------- */
+  background-image: url('https://www.transparenttextures.com/patterns/light-paper-texture.png');
+  background-color: #fef9e6;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #1e2a2e;
+  line-height: 1.5;
+}
+
+/* For better readability overlay */
+.site-wrapper {
+  max-width: 1280px;
+  margin: 0 auto;
+  background: rgba(255, 253, 245, 0.92);
+  backdrop-filter: brightness(1.02);
+  box-shadow: 0 0 30px rgba(0,0,0,0.05);
+  min-height: 100vh;
+}
+
+header {
+  background: #0b3b2f;
+  color: #f7f3e0;
+  padding: 1rem 2rem;
+  border-bottom: 5px solid #c9a87b;
+}
+
+.logo-container h1 {
+  font-size: 2rem;
+  letter-spacing: -0.5px;
+  font-weight: 700;
+}
+
+.tagline {
+  font-style: italic;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.main-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.main-nav a {
+  color: #f7f3e0;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: 0.2s;
+  background: rgba(255,255,240,0.1);
+}
+
+.main-nav a:hover, .main-nav a.active {
+  background: #c9a87b;
+  color: #0b3b2f;
+}
+
+main {
+  padding: 2rem;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #8b5a2b;
+  border-left: 6px solid #b87c4a;
+  padding-left: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn, .btn-outline {
+  display: inline-block;
+  background: #8b5a2b;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #8b5a2b;
+  color: #8b5a2b;
+}
+
+.btn-outline:hover, .btn:hover {
+  background: #b87c4a;
+  color: white;
+  border-color: #b87c4a;
+}
+
+.home-grid, .image-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.card, .gallery-item {
+  background: #fffaf0;
+  border-radius: 24px;
+  padding: 1.2rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  flex: 1 1 220px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  transition: transform 0.2s;
+}
+
+.gallery-item a:hover img {
+  transform: scale(1.02);
+}
+
+.hadith-of-day {
+  background: #e5d6b5;
+  padding: 1.5rem;
+  border-radius: 28px;
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.contact-info, .scholars-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.contact-card {
+  background: white;
+  border-radius: 24px;
+  padding: 1.5rem;
+  flex: 1;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+}
+
+.resource-links {
+  list-style: none;
+  padding: 1rem;
+}
+
+.resource-links li {
+  margin: 0.8rem 0;
+}
+
+.resource-links a, .external-resource a {
+  color: #0b3b2f;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+footer {
+  background: #1a3f35;
+  color: #ddd8c5;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+.verses-box, .quotes-section {
+  background: #f2e8d5;
+  padding: 1.5rem;
+  border-radius: 28px;
+  margin: 2rem 0;
+}
+
+.arabic {
+  font-size: 1.3rem;
+  font-family: 'Amiri', serif;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+blockquote {
+  font-style: italic;
+  padding: 0.8rem;
+  border-left: 4px solid #b87c4a;
+  margin: 1rem 0;
+}
+
+@media (max-width: 700px) {
+  .main-nav ul { justify-content: center; }
+  h2 { font-size: 1.6rem; }
+}
